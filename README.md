@@ -17,3 +17,5 @@
 \- \*\*`lab3/`\*\* — Створення кастомних Docker-образів (`Dockerfile`) для Nginx, Flask (Python 3.11) та Express (Node.js 18), версіонування та публікація на Docker Hub (`oleksandra2345678`).
 
 \- \*\*`lab4/`\*\* — Мережі в Docker, взаємодія контейнерів (Flask, Node.js, MySQL) та налаштування NAT.
+
+- **`lab5/`** — Розгортання мультиконтейнерних додатків і LEMP-стеку за допомогою Docker Compose.
