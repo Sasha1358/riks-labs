@@ -23,3 +23,5 @@
 - **`lab6/`** — Ознайомлення з Kubernetes (k8s), розгортання кластера Minikube, робота з Pod, Deployment, Service, ConfigMap та Ingress.
 
 - **`lab7/`** — Основи Infrastructure as Code (IaC) та автоматизація розгортання інфраструктури за допомогою Terraform (`init`, `plan`, `apply`, змінні, `destroy`).
+
+- **`lab8/`** — Автоматизація налаштування інфраструктури за допомогою Ansible (інвентар, ad-hoc команди, балансир Nginx + Apache2, власний плейбук `site.yml`).
