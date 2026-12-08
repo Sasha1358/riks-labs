@@ -21,3 +21,5 @@
 - **`lab5/`** — Розгортання мультиконтейнерних додатків і LEMP-стеку за допомогою Docker Compose.
 
 - **`lab6/`** — Ознайомлення з Kubernetes (k8s), розгортання кластера Minikube, робота з Pod, Deployment, Service, ConfigMap та Ingress.
+
+- **`lab7/`** — Основи Infrastructure as Code (IaC) та автоматизація розгортання інфраструктури за допомогою Terraform (`init`, `plan`, `apply`, змінні, `destroy`).
