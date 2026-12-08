@@ -1,0 +1,29 @@
+---
+- name: Перевірка доступності та базовий аудит вузлів
+  hosts: all
+  tasks:
+    - name: Перевірити з'єднання (ping)
+      ping:
+
+    - name: Вивести системну інформацію вузлів
+      debug:
+        msg: "Вузол {{ inventory_hostname }} | ОС: {{ ansible_distribution }} {{ ansible_distribution_version }} | IP: {{ ansible_default_ipv4.address | default('local') }}"
+
+- name: Розгортання вебсерверів Apache
+  import_playbook: webserver.yml
+
+- name: Розгортання балансира навантаження Nginx
+  import_playbook: loadbalancer.yml
+
+- name: Фінальна перевірка балансира з контрольного вузла
+  hosts: controller
+  tasks:
+    - name: Перевірити HTTP-відповідь балансира lb01
+      uri:
+        url: http://localhost:8080
+        return_content: yes
+      register: lb_response
+
+    - name: Вивести отриману сторінку
+      debug:
+        var: lb_response.content
